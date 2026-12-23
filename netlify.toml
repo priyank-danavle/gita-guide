@@ -20,3 +20,4 @@
   from = "/api/listen"
   to = "/.netlify/functions/listen"
   status = 200
+

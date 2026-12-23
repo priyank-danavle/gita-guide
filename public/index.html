@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Gita Guide AI — Seek Clarity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500&family=Noto+Sans+Gujarati:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="bg-layer" aria-hidden="true">
+    <img src="/background.jpg" alt="" class="bg-image">
+    <div class="bg-vignette"></div>
+    <canvas id="particles-canvas" class="particles-canvas"></canvas>
+  </div>
+
+  <div class="app-shell">
+    <header class="top-header">
+      <div class="brand">
+        <svg class="feather-icon" aria-hidden="true" viewBox="0 0 64 64" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 54C22 42 36 28 52 10" stroke="#e5c16c" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M22 44C17 34 21 20 34 12C45 5 55 9 54 20C53 33 38 42 22 44Z" fill="#174a57" fill-opacity="0.72" stroke="#e5c16c" stroke-width="1.5"/>
+          <ellipse cx="38" cy="24" rx="8.5" ry="11" transform="rotate(35 38 24)" fill="#183a6e" stroke="#f3da9b" stroke-width="1.4"/>
+          <ellipse cx="38" cy="24" rx="4" ry="5.5" transform="rotate(35 38 24)" fill="#071124" stroke="#4fd1c5" stroke-width="1.2"/>
+          <circle cx="39" cy="22.5" r="1.5" fill="#f3da9b"/>
+        </svg>
+        <span class="brand-title">Gita Guide AI</span>
+      </div>
+
+      <div class="header-actions">
+        <fieldset class="lang-switch" aria-label="Language">
+          <legend class="visually-hidden">Language</legend>
+          <label class="lang-pill" for="lang-en">
+            <input type="radio" id="lang-en" name="language" value="en" checked>
+            <span>English</span>
+          </label>
+          <label class="lang-pill" for="lang-hi">
+            <input type="radio" id="lang-hi" name="language" value="hi">
+            <span>हिन्दी</span>
+          </label>
+          <label class="lang-pill" for="lang-gu">
+            <input type="radio" id="lang-gu" name="language" value="gu">
+            <span>ગુજરાતી</span>
+          </label>
+        </fieldset>
+
+        <button type="button" id="mute-btn" class="icon-btn" aria-label="Mute background music" aria-pressed="false" title="Mute music">
+          <svg id="mute-icon-on" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          </svg>
+          <svg id="mute-icon-off" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <line x1="23" y1="9" x2="17" y2="15"></line>
+            <line x1="17" y1="9" x2="23" y2="15"></line>
+          </svg>
+        </button>
+
+        <button type="button" id="history-btn" class="icon-btn" aria-label="Conversation history" title="History">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </button>
+
+        <button type="button" id="signin-btn" class="signin-btn">Sign In</button>
+      </div>
+    </header>
+
+    <main class="center-stage">
+      <div class="mobile-face-spacer" aria-hidden="true"></div>
+
+      <section class="hero-block">
+        <h1>What's troubling you, Parth?</h1>
+        <p class="hero-subtitle">Seek clarity through the timeless wisdom of the Bhagavad Gita.</p>
+      </section>
+
+      <section id="captions-panel" class="captions-panel" aria-live="polite" hidden>
+        <div id="voice-state-bar" class="voice-state-bar" hidden>
+          <span class="voice-dot" aria-hidden="true"></span>
+          <span id="voice-state-text">Listening</span>
+          <button type="button" id="done-listening-btn" class="mini-action-btn" hidden>Done speaking</button>
+          <button type="button" id="stop-speech-btn" class="mini-action-btn" hidden>Stop speaking</button>
+          <button type="button" id="end-voice-btn" class="mini-action-btn end-btn">End</button>
+        </div>
+
+        <div id="conversation-log" class="conversation-log"></div>
+
+        <div id="verse-card" class="verse-card" hidden>
+          <p id="verse-card-ref" class="verse-card-ref"></p>
+          <blockquote id="verse-card-sanskrit" class="verse-card-sanskrit" lang="sa"></blockquote>
+          <p id="verse-card-translation" class="verse-card-translation"></p>
+        </div>
+      </section>
+
+      <div id="status-banner" class="status-banner" role="status" aria-live="polite" hidden></div>
+
+      <form id="chat-form" class="composer-wrap" novalidate>
+        <div class="composer-pill">
+          <button type="button" id="new-chat-btn" class="composer-icon-btn" aria-label="Start new conversation" title="New conversation">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+          </button>
+
+          <label for="user-input" class="visually-hidden">Share your thoughts with Krishna</label>
+          <input
+            type="text"
+            id="user-input"
+            name="message"
+            maxlength="1500"
+            autocomplete="off"
+            placeholder="Share your thoughts with Krishna..."
+          >
+
+          <button type="button" id="mic-btn" class="composer-icon-btn mic-btn" aria-label="Start voice conversation" aria-pressed="false" title="Voice conversation">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              <line x1="12" y1="19" x2="12" y2="23"></line>
+              <line x1="8" y1="23" x2="16" y2="23"></line>
+            </svg>
+          </button>
+
+          <button type="submit" id="send-btn" class="send-btn" aria-label="Send message">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+      </form>
+
+      <div class="topic-chips" role="group" aria-label="Suggested topics">
+        <button type="button" class="chip" data-topic="I am struggling with overthinking.">overthinking</button>
+        <button type="button" class="chip" data-topic="I feel lost about my purpose in life.">purpose in life</button>
+        <button type="button" class="chip" data-topic="I am feeling crushed by a recent failure.">failure</button>
+        <button type="button" class="chip" data-topic="I am struggling with controlling desires.">controlling desires</button>
+      </div>
+    </main>
+
+    <footer class="bottom-verse">
+      <p class="footer-ref">Bhagavad Gita 2.47</p>
+      <p class="footer-sanskrit" lang="sa">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥</p>
+      <p id="footer-translation" class="footer-translation">You have a right to action alone, never to its fruits. Let not the results be your motive, nor be attached to inaction.</p>
+    </footer>
+  </div>
+
+  <!-- First-visit popup: AI guide notice, privacy notice, 18+ confirmation -->
+  <dialog id="welcome-dialog" class="modal-dialog" aria-labelledby="welcome-title">
+    <form id="welcome-form" method="dialog">
+      <h2 id="welcome-title">Welcome to Gita Guide AI</h2>
+      <p class="modal-lead">An AI guide inspired by the Gita. It is not God and can make mistakes.</p>
+      <div class="modal-privacy">
+        <p>Messages are sent to Google's Gemini. On the free tier, Google may use them and people may review them. Don't share names or private details.</p>
+      </div>
+      <label class="modal-checkbox" for="age-confirm">
+        <input type="checkbox" id="age-confirm" required>
+        <span>I confirm that I am 18 or older.</span>
+      </label>
+      <p id="welcome-error" class="modal-error" role="alert" hidden></p>
+      <div class="modal-actions">
+        <button type="submit" class="modal-primary-btn">Continue</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Local device history dialog -->
+  <dialog id="history-dialog" class="modal-dialog" aria-labelledby="history-title">
+    <div class="modal-header-row">
+      <h2 id="history-title">Saved History (This Device)</h2>
+      <button type="button" id="close-history-btn" class="icon-btn" aria-label="Close history">✕</button>
+    </div>
+    <p class="modal-note">Conversations stay only in this browser. Nothing is stored on any server.</p>
+    <div id="history-list" class="history-list"></div>
+    <div class="modal-actions">
+      <button type="button" id="clear-history-btn" class="modal-secondary-btn">Clear All</button>
+    </div>
+  </dialog>
+
+  <!-- Sign In coming soon dialog -->
+  <dialog id="signin-dialog" class="modal-dialog" aria-labelledby="signin-title">
+    <div class="modal-header-row">
+      <h2 id="signin-title">Sign In</h2>
+      <button type="button" id="close-signin-btn" class="icon-btn" aria-label="Close">✕</button>
+    </div>
+    <p class="modal-lead">Coming soon.</p>
+    <div class="modal-actions">
+      <button type="button" id="ok-signin-btn" class="modal-primary-btn">OK</button>
+    </div>
+  </dialog>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

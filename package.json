@@ -1,0 +1,13 @@
+{
+  "name": "gita-guide",
+  "version": "1.0.0",
+  "description": "An AI guide inspired by Shri Krishna's teachings in the Bhagavad Gita.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
+

@@ -1,0 +1,328 @@
+[
+  {
+    "id": "bg-2-14",
+    "chapter": 2,
+    "verse": 14,
+    "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥",
+    "translations": {
+      "en": "The contacts of the senses with their objects bring cold and heat, pleasure and pain. They come and go and are impermanent; endure them calmly.",
+      "hi": "हे कौन्तेय, इन्द्रियों और विषयों के संयोग से सर्दी-गर्मी और सुख-दुःख आते हैं। ये आने-जाने वाले और अनित्य हैं; इन्हें धैर्य से सहन करो।",
+      "gu": "હે કૌંતેય, ઇન્દ્રિયો અને વિષયોના સંયોગથી ઠંડી-ગરમી અને સુખ-દુઃખ ઉત્પન્ન થાય છે. તે આવતા-જતા અને અનિત્ય છે; તેમને ધીરજથી સહન કર."
+    },
+    "themes": ["anxiety", "grief", "failure"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-2-47",
+    "chapter": 2,
+    "verse": 47,
+    "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+    "translations": {
+      "en": "You have a right to action alone, never to its fruits. Do not let the results of action be your motive, nor let yourself be attached to inaction.",
+      "hi": "तुम्हारा अधिकार केवल कर्म करने में है, फल में कभी नहीं। कर्मफल की इच्छा को अपना उद्देश्य मत बनाओ, और अकर्मण्यता में भी आसक्त मत हो।",
+      "gu": "તારો અધિકાર માત્ર કર્મ કરવામાં છે, ફળમાં ક્યારેય નહીં. કર્મફળની ઇચ્છાને તારું કારણ ન બનાવ, અને અકર્મણ્યતામાં પણ આસક્ત ન થા."
+    },
+    "themes": ["duty", "anxiety", "failure"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-2-48",
+    "chapter": 2,
+    "verse": 48,
+    "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय ।\nसिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+    "translations": {
+      "en": "Steadfast in balance, perform your actions, letting go of attachment, remaining even-minded in success and failure. This evenness of mind is called yoga.",
+      "hi": "आसक्ति को त्यागकर, सफलता और असफलता में समान भाव रखते हुए अपने कर्तव्य का पालन करो। मन की यही समता योग कहलाती है।",
+      "gu": "આસક્તિ ત્યજીને, સફળતા અને નિષ્ફળતામાં સમભાવ રાખીને તારા કર્મો કર. મનની આ સમતા જ યોગ કહેવાય છે."
+    },
+    "themes": ["failure", "anxiety", "duty"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-2-56",
+    "chapter": 2,
+    "verse": 56,
+    "sanskrit": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः ।\nवीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥",
+    "translations": {
+      "en": "One whose mind is unshaken in sorrow, who does not crave pleasure, and who is free from attachment, fear, and anger is called a person of steady wisdom.",
+      "hi": "जो दुःख में विचलित नहीं होता, सुख की कामना से मुक्त है, तथा राग, भय और क्रोध से परे है, वह स्थिर बुद्धि वाला कहलाता है।",
+      "gu": "જે દુઃખમાં વિચલિત થતો નથી, સુખની લાલસાથી મુક્ત છે, અને રાગ, ભય તથા ક્રોધથી મુક્ત છે, તે સ્થિતપ્રજ્ઞ કહેવાય છે."
+    },
+    "themes": ["grief", "anger", "anxiety"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-2-62",
+    "chapter": 2,
+    "verse": 62,
+    "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते ।\nसङ्गात्सञ्जायते कामः कामात्क्रोधोऽभिजायते ॥",
+    "translations": {
+      "en": "Dwelling continually on objects creates attachment to them; from attachment arises craving, and from thwarted craving arises anger.",
+      "hi": "विषयों का लगातार चिंतन करने से उनमें आसक्ति होती है; आसक्ति से कामना और कामना में बाधा आने से क्रोध उत्पन्न होता है।",
+      "gu": "વિષયોનું સતત ચિંતન કરવાથી તેમાં આસક્તિ જન્મે છે; આસક્તિમાંથી કામના અને કામનામાંથી ક્રોધ ઉત્પન્ન થાય છે."
+    },
+    "themes": ["anger", "comparison"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-2-63",
+    "chapter": 2,
+    "verse": 63,
+    "sanskrit": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥",
+    "translations": {
+      "en": "From anger comes delusion; from delusion, confusion of memory; from confusion of memory, loss of discernment; and from that, one loses one's footing.",
+      "hi": "क्रोध से मोह उत्पन्न होता है, मोह से स्मृति भटकती है, स्मृति भ्रमित होने से बुद्धि का नाश होता है, और इससे व्यक्ति अपनी राह खो देता है।",
+      "gu": "ક્રોધથી મોહ થાય છે, મોહથી સ્મૃતિ ભ્રમિત થાય છે, સ્મૃતિભ્રંશથી બુદ્ધિનો નાશ થાય છે, અને તેનાથી વ્યક્તિ પોતાનો માર્ગ ગુમાવે છે."
+    },
+    "themes": ["anger"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-2-70",
+    "chapter": 2,
+    "verse": 70,
+    "sanskrit": "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् ।\nतद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥",
+    "translations": {
+      "en": "Just as waters enter the ocean, which remains full and unmoved, one who stays steady amidst passing desires attains peace, not one who chases every craving.",
+      "hi": "जैसे नदियों का जल सदा भरे हुए शांत समुद्र में समा जाता है, वैसे ही जो व्यक्ति इच्छाओं के बीच भी शांत रहता है, वही शांति पाता है।",
+      "gu": "જેમ સદા ભરેલા અને અચલ સમુદ્રમાં બધાં જળ સમાઈ જાય છે, તેમ જેની અંદર બધી કામનાઓ શાંત રહે છે તે જ શાંતિ પામે છે."
+    },
+    "themes": ["anxiety", "comparison"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-3-8",
+    "chapter": 3,
+    "verse": 8,
+    "sanskrit": "नियतं कुरु कर्म त्वं कर्म ज्यायो ह्यकर्मणः ।\nशरीरयात्रापि च ते न प्रसिद्ध्येदकर्मणः ॥",
+    "translations": {
+      "en": "Do your allotted work, for action is better than inaction. Even the simple upkeep of your body cannot be sustained without action.",
+      "hi": "अपना नियत कर्म करो, क्योंकि अकर्मण्यता से कर्म करना श्रेष्ठ है। बिना कर्म किए तो शरीर का निर्वाह भी संभव नहीं है।",
+      "gu": "તારું નિયત કર્મ કર, કારણ કે અકર્મ કરતાં કર્મ શ્રેષ્ઠ છે. કર્મ કર્યા વિના તો શરીરનો નિર્વાહ પણ શક્ય નથી."
+    },
+    "themes": ["duty", "self-doubt", "failure"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-3-35",
+    "chapter": 3,
+    "verse": 35,
+    "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् ।\nस्वधर्मे निधनं श्रेयः परधर्मो भयावहः ॥",
+    "translations": {
+      "en": "Better is one's own path, even if imperfect, than the path of another well performed. Walking one's own authentic path brings peace; imitating another brings fear.",
+      "hi": "दूसरों के मार्ग की नकल करने से कहीं बेहतर अपना स्वयं का कर्तव्य है, चाहे वह अपूर्ण ही क्यों न दिखे। अपनी राह पर चलना ही सच्चा और सुरक्षित है।",
+      "gu": "બીજાના સારી રીતે કરેલા કર્તવ્ય કરતાં પોતાનો સ્વધર્મ, ભલે તે ગુણરહિત લાગે, તે જ શ્રેષ્ઠ છે. પોતાની રાહ પર ચાલવું જ સુરક્ષિત છે."
+    },
+    "themes": ["comparison", "self-doubt", "duty"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-4-18",
+    "chapter": 4,
+    "verse": 18,
+    "sanskrit": "कर्मण्यकर्म यः पश्येदकर्मणि च कर्म यः ।\nस बुद्धिमान्मनुष्येषु स युक्तः कृत्स्नकर्मकृत् ॥",
+    "translations": {
+      "en": "One who sees stillness in the midst of action, and meaningful action in quiet restraint, is truly wise among people.",
+      "hi": "जो कर्म में भी आंतरिक शांति देखता है और शांत ठहराव में भी सार्थक कर्म देखता है, वही मनुष्यों में बुद्धिमान है।",
+      "gu": "જે કર્મમાં પણ આંતરિક શાંતિ જુએ છે અને શાંત વિરામમાં પણ કર્મ જુએ છે, તે મનુષ્યોમાં ખરો બુદ્ધિમાન છે."
+    },
+    "themes": ["duty", "anxiety"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-5-10",
+    "chapter": 5,
+    "verse": 10,
+    "sanskrit": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।\nलिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥",
+    "translations": {
+      "en": "One who acts without clinging to results, offering work to a higher purpose, remains untouched by distress, like a lotus leaf untouched by water.",
+      "hi": "जो आसक्ति त्यागकर और समर्पण भाव से कर्म करता है, वह कठिनाइयों से वैसे ही अछूता रहता है जैसे जल में रहते हुए भी कमल का पत्ता।",
+      "gu": "જે આસક્તિ ત્યજીને સમર્પણ ભાવથી કર્મ કરે છે, તે મુશ્કેલીઓથી એવી જ રીતે અલિપ્ત રહે છે જેમ પાણીમાં રહીને પણ કમળનું પાન."
+    },
+    "themes": ["anxiety", "duty"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-5-23",
+    "chapter": 5,
+    "verse": 23,
+    "sanskrit": "शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात् ।\nकामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः ॥",
+    "translations": {
+      "en": "One who learns to steady the sudden surge of craving and anger right here in this life is truly balanced and at peace.",
+      "hi": "जो इसी जीवन में कामना और क्रोध के तेज आवेग को सहन और शांत करना सीख लेता है, वही संतुलित और सुखी है।",
+      "gu": "જે આ જ જીવનમાં કામના અને ક્રોધના વેગને સહન અને શાંત કરી શકે છે, તે જ સંતુલિત અને સુખી છે."
+    },
+    "themes": ["anger"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-6-5",
+    "chapter": 6,
+    "verse": 5,
+    "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+    "translations": {
+      "en": "Lift yourself by your own effort; do not tear yourself down. For you alone can be your own truest friend, or your own harsh enemy.",
+      "hi": "अपने आप को अपने ही प्रयास से ऊपर उठाओ, खुद को निराश मत होने दो। तुम ही अपने सबसे अच्छे मित्र हो, और तुम ही अपने शत्रु भी बन सकते हो।",
+      "gu": "પોતાની જાતને પોતાના જ પ્રયત્નથી ઊંચી લાવ, જાતને હતાશ ન થવા દે. તું જ તારો સૌથી મોટો મિત્ર છે, અને તું જ તારો શત્રુ પણ છે."
+    },
+    "themes": ["self-doubt", "failure", "loneliness"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-6-6",
+    "chapter": 6,
+    "verse": 6,
+    "sanskrit": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः ।\nअनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥",
+    "translations": {
+      "en": "For one who has steadied the mind, the mind itself is a loyal friend; for one who leaves it untamed, it acts like an enemy.",
+      "hi": "जिसने अपने मन को साध लिया है, उसका मन ही उसका सच्चा मित्र बन जाता है; पर अनियंत्रित मन शत्रु की तरह व्यवहार करता है।",
+      "gu": "જેણે પોતાના મનને જીતી લીધું છે, તેનું મન જ તેનો મિત્ર છે; પરંતુ અસંયમિત મન શત્રુ જેવું વર્તે છે."
+    },
+    "themes": ["self-doubt", "anger", "anxiety"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-6-26",
+    "chapter": 6,
+    "verse": 26,
+    "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥",
+    "translations": {
+      "en": "Whenever the restless, unsteady mind wanders away, gently bring it back and center it within yourself.",
+      "hi": "यह चंचल और अस्थिर मन जहाँ-जहाँ भटकता है, वहाँ-वहाँ से इसे धीरे से समेटकर अपने भीतर शांत करो।",
+      "gu": "આ ચંચળ અને અસ્થિર મન જ્યાં-જ્યાં ભટકે છે, ત્યાં-ત્યાંથી તેને હળવેથી પાછું વાળીને પોતાનામાં સ્થિર કર."
+    },
+    "themes": ["anxiety", "self-doubt"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-6-35",
+    "chapter": 6,
+    "verse": 35,
+    "sanskrit": "असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+    "translations": {
+      "en": "Without a doubt, the mind is restless and hard to steady; yet through patient practice and gentle letting go, it can be calmed.",
+      "hi": "निःसंदेह मन बहुत चंचल और वश में करना कठिन है, लेकिन निरंतर अभ्यास और वैराग्य से इसे शांत किया जा सकता है।",
+      "gu": "નિઃશંકપણે મન અત્યંત ચંચળ અને કાબૂમાં લેવું કઠિન છે, પરંતુ સતત અભ્યાસ અને વૈરાગ્યથી તેને શાંત કરી શકાય છે."
+    },
+    "themes": ["anxiety", "failure", "self-doubt"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-6-40",
+    "chapter": 6,
+    "verse": 40,
+    "sanskrit": "पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।\nन हि कल्याणकृत्कश्चिद् दुर्गतिं तात गच्छति ॥",
+    "translations": {
+      "en": "No sincere effort toward what is good is ever wasted, neither now nor later. One who strives with honesty never truly comes to ruin.",
+      "hi": "अच्छाई के लिए किया गया कोई भी सच्चा प्रयास कभी व्यर्थ नहीं जाता। जो नेक प्रयास करता है, उसका कभी पतन नहीं होता।",
+      "gu": "સારા કાર્ય માટે કરેલો કોઈ પણ સાચો પ્રયત્ન ક્યારેય વ્યર્થ જતો નથી. શુભ પ્રયાસ કરનારની ક્યારેય દુર્ગતિ થતી નથી."
+    },
+    "themes": ["failure", "self-doubt"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-9-22",
+    "chapter": 9,
+    "verse": 22,
+    "sanskrit": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥",
+    "translations": {
+      "en": "For those who stay connected with steady trust and devotion, I look after what they need and protect what they hold.",
+      "hi": "जो लोग अनन्य भाव और विश्वास से जुड़े रहते हैं, उनकी आवश्यकताओं और कल्याण की चिंता मैं स्वयं करता हूँ।",
+      "gu": "જે લોકો અનન્ય ભાવ અને શ્રદ્ધાથી જોડાયેલા રહે છે, તેમની જરૂરિયાતો અને કલ્યાણની સંભાળ હું રાખું છું."
+    },
+    "themes": ["loneliness", "anxiety"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-9-29",
+    "chapter": 9,
+    "verse": 29,
+    "sanskrit": "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः ।\nये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम् ॥",
+    "translations": {
+      "en": "I am equal to all beings; none is hated or favored by me. Those who turn toward love and presence find that presence within themselves.",
+      "hi": "मैं सभी प्राणियों के प्रति समभाव रखता हूँ; न कोई मेरा शत्रु है और न पक्षपात का पात्र। जो प्रेम से जुड़ते हैं, वे मेरे भीतर हैं और मैं उनमें।",
+      "gu": "હું સર્વ પ્રાણીઓ પ્રત્યે સમાન છું; મારે કોઈ દ્વેષ્ય કે પ્રિય નથી. જેઓ પ્રેમથી જોડાય છે, તેઓ મારામાં છે અને હું તેમનામાં છું."
+    },
+    "themes": ["loneliness", "comparison"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-11-33",
+    "chapter": 11,
+    "verse": 33,
+    "sanskrit": "तस्मात्त्वमुत्तिष्ठ यशो लभस्व जित्वा शत्रून्भुङ्क्ष्व राज्यं समृद्धम् ।",
+    "translations": {
+      "en": "Therefore, rise up, gather your courage, face what stands before you, and step forward into your life.",
+      "hi": "इसलिए उठो, साहस जुटाओ, अपने सामने खड़ी चुनौतियों का सामना करो और पूरे आत्मविश्वास से आगे बढ़ो।",
+      "gu": "તેથી ઊભો થા, હિંમત એકત્ર કર, તારી સામેની મુશ્કેલીઓનો સામનો કર અને જીવનમાં આગળ વધ."
+    },
+    "themes": ["self-doubt", "failure", "duty"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-12-13",
+    "chapter": 12,
+    "verse": 13,
+    "sanskrit": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।\nनिर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥",
+    "translations": {
+      "en": "Free from ill will toward any being, friendly and compassionate, without possessiveness or pride, balanced in joy and sorrow, and forgiving.",
+      "hi": "जो किसी से द्वेष नहीं रखता, सबका मित्र और करुणावान है, अहंकार से मुक्त है, सुख-दुःख में समान और क्षमाशील है, वह प्रिय है।",
+      "gu": "જે કોઈના પ્રત્યે દ્વેષ રાખતો નથી, સૌનો મિત્ર અને કરુણાશીલ છે, અહંકારરહિત અને ક્ષમાશીલ છે, તે સર્વને પ્રિય છે."
+    },
+    "themes": ["anger", "loneliness", "comparison"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-12-15",
+    "chapter": 12,
+    "verse": 15,
+    "sanskrit": "यस्मान्नोद्विजते लोको लोकान्नोद्विजते च यः ।\nहर्षामर्षभयोद्वेगैर्मुक्तो यः स च मे प्रियः ॥",
+    "translations": {
+      "en": "One who does not trouble the world and is not troubled by it—free from agitation, envy, fear, and restlessness—is deeply dear.",
+      "hi": "जिससे संसार को कष्ट नहीं होता और जो संसार से विचलित नहीं होता, जो ईर्ष्या, भय और उद्वेग से मुक्त है, वह अत्यंत प्रिय है।",
+      "gu": "જેનાથી જગતને કોઈ ઉદ્વેગ થતો નથી અને જે જગતથી વ્યથિત થતો નથી, જે ઈર્ષ્યા, ભય અને અશાંતિથી મુક્ત છે તે પ્રિય છે."
+    },
+    "themes": ["comparison", "anxiety", "anger"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-13-28",
+    "chapter": 13,
+    "verse": 28,
+    "sanskrit": "समं पश्यन्हि सर्वत्र समवस्थितमीश्वरम् ।\nन हिनस्त्यात्मनात्मानं ततो याति परां गतिम् ॥",
+    "translations": {
+      "en": "Seeing the same quiet presence everywhere and in everyone, one no longer harms oneself and moves toward lasting peace.",
+      "hi": "हर जगह और हर व्यक्ति में एक ही उपस्थिति को देखते हुए, मनुष्य स्वयं को पीड़ा नहीं पहुँचाता और परम शांति की ओर बढ़ता है।",
+      "gu": "સર્વત્ર અને દરેકમાં એક જ ઉપસ્થિતિ જોનાર વ્યક્તિ પોતાની જાતને હાનિ પહોંચાડતી નથી અને પરમ શાંતિ તરફ આગળ વધે છે."
+    },
+    "themes": ["loneliness", "comparison", "grief"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-18-66",
+    "chapter": 18,
+    "verse": 66,
+    "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज ।\nअहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥",
+    "translations": {
+      "en": "Let go of all the heavy burdens of anxiety you are carrying; take refuge in stillness and trust. Do not grieve.",
+      "hi": "चिंताओं का सारा भारी बोझ छोड़ दो और विश्वास के साथ शरण में आओ। तुम व्यर्थ शोक मत करो।",
+      "gu": "ચિંતાઓનો બધો ભાર છોડી દે અને શ્રદ્ધા સાથે શરણમાં આવ. તું શોક ન કર."
+    },
+    "themes": ["grief", "anxiety", "self-doubt"],
+    "status": "unverified"
+  },
+  {
+    "id": "bg-18-78",
+    "chapter": 18,
+    "verse": 78,
+    "sanskrit": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः ।\nतत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम ॥",
+    "translations": {
+      "en": "Wherever clear wisdom and sincere, courageous effort walk together, there goodness, clarity, and steady strength are assured.",
+      "hi": "जहाँ स्पष्ट विवेक और साहसपूर्ण ईमानदार प्रयास साथ-साथ चलते हैं, वहाँ कल्याण, सफलता और स्थिर बल निश्चित रहते हैं।",
+      "gu": "જ્યાં સ્પષ્ટ વિવેક અને સાહસપૂર્વકનો પ્રામાણિક પ્રયાસ સાથે હોય છે, ત્યાં કલ્યાણ, વિજય અને સ્થિર બળ નિશ્ચિત હોય છે."
+    },
+    "themes": ["duty", "failure", "self-doubt"],
+    "status": "unverified"
+  }
+]
+

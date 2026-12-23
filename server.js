@@ -72,9 +72,16 @@ function loadApiKey() {
 }
 
 function loadVerses() {
-  const versesPath = path.join(__dirname, "verses.json");
-  const raw = fs.readFileSync(versesPath, "utf8");
-  return JSON.parse(raw);
+  const candidates = [
+    path.join(__dirname, "verses.json"),
+    path.join(process.cwd(), "verses.json"),
+  ];
+  for (const versesPath of candidates) {
+    if (fs.existsSync(versesPath)) {
+      return JSON.parse(fs.readFileSync(versesPath, "utf8"));
+    }
+  }
+  return [];
 }
 
 function isCrisisMessage(text) {
@@ -333,53 +340,52 @@ async function callGuideModel({ apiKey, language, parts, verifiedVerses, history
   return JSON.parse(rawText);
 }
 
-async function handleAsk(req, res) {
-  let body;
-  try {
-    body = await readJsonBody(req, 64 * 1024);
-  } catch (err) {
-    return sendJson(res, 400, { error: err.message });
-  }
-
+async function processAsk(body = {}) {
   const message = typeof body.message === "string" ? body.message.trim() : "";
   const language = ["en", "hi", "gu"].includes(body.language) ? body.language : "en";
   const isAdult = body.isAdult === true;
 
   if (!isAdult) {
-    return sendJson(res, 400, {
-      error: "Please confirm that you are 18 or older before asking.",
-    });
+    return {
+      status: 400,
+      data: { error: "Please confirm that you are 18 or older before asking." },
+    };
   }
   if (!message) {
-    return sendJson(res, 400, { error: "Please write what is on your mind." });
+    return { status: 400, data: { error: "Please write what is on your mind." } };
   }
   if (message.length > 1500) {
-    return sendJson(res, 400, {
-      error: "Please keep your message under 1500 characters.",
-    });
+    return {
+      status: 400,
+      data: { error: "Please keep your message under 1500 characters." },
+    };
   }
 
   if (isCrisisMessage(message)) {
     const safetyText = SAFETY_REPLIES[language];
-    return sendJson(res, 200, {
-      transcript: message,
-      safetyTriggered: true,
-      emotion: "grief",
-      ttsStyle: EMOTION_STYLES.grief,
-      opening: safetyText,
-      guidance: "",
-      openingCaption: safetyText,
-      guidanceCaption: "",
-      reply: safetyText,
-      verse: null,
-    });
+    return {
+      status: 200,
+      data: {
+        transcript: message,
+        safetyTriggered: true,
+        emotion: "grief",
+        ttsStyle: EMOTION_STYLES.grief,
+        opening: safetyText,
+        guidance: "",
+        openingCaption: safetyText,
+        guidanceCaption: "",
+        reply: safetyText,
+        verse: null,
+      },
+    };
   }
 
   const apiKey = loadApiKey();
   if (!apiKey) {
-    return sendJson(res, 500, {
-      error: "Server configuration error: GEMINI_API_KEY is not set.",
-    });
+    return {
+      status: 500,
+      data: { error: "Server configuration error: GEMINI_API_KEY is not set." },
+    };
   }
 
   const verifiedVerses = loadVerses().filter((v) => v.status === "verified");
@@ -392,41 +398,56 @@ async function handleAsk(req, res) {
       history: body.history,
       parts: [{ text: `User message: ${message}` }],
     });
-    return sendJson(res, 200, formatModelReply(parsed, verifiedVerses, language, message));
+    return {
+      status: 200,
+      data: formatModelReply(parsed, verifiedVerses, language, message),
+    };
   } catch (err) {
-    return sendJson(res, err.status || 502, {
-      error: err.message || "Unable to connect right now. Please try again in a moment.",
-    });
+    return {
+      status: err.status || 502,
+      data: {
+        error: err.message || "Unable to connect right now. Please try again in a moment.",
+      },
+    };
   }
 }
 
-async function handleAskAudio(req, res) {
+async function handleAsk(req, res) {
   let body;
   try {
-    body = await readJsonBody(req, 6 * 1024 * 1024);
+    body = await readJsonBody(req, 64 * 1024);
   } catch (err) {
     return sendJson(res, 400, { error: err.message });
   }
+  const result = await processAsk(body);
+  return sendJson(res, result.status, result.data);
+}
 
+async function processAskAudio(body = {}) {
   const audioBase64 = typeof body.audioBase64 === "string" ? body.audioBase64.trim() : "";
   const mimeType = typeof body.mimeType === "string" ? body.mimeType.split(";")[0].trim() : "audio/webm";
   const language = ["en", "hi", "gu"].includes(body.language) ? body.language : "en";
   const isAdult = body.isAdult === true;
 
   if (!isAdult) {
-    return sendJson(res, 400, {
-      error: "Please confirm that you are 18 or older before asking.",
-    });
+    return {
+      status: 400,
+      data: { error: "Please confirm that you are 18 or older before asking." },
+    };
   }
   if (!audioBase64) {
-    return sendJson(res, 400, { error: "No audio received. Please try speaking again." });
+    return {
+      status: 400,
+      data: { error: "No audio received. Please try speaking again." },
+    };
   }
 
   const apiKey = loadApiKey();
   if (!apiKey) {
-    return sendJson(res, 500, {
-      error: "Server configuration error: GEMINI_API_KEY is not set.",
-    });
+    return {
+      status: 500,
+      data: { error: "Server configuration error: GEMINI_API_KEY is not set." },
+    };
   }
 
   const verifiedVerses = loadVerses().filter((v) => v.status === "verified");
@@ -449,32 +470,43 @@ async function handleAskAudio(req, res) {
         },
       ],
     });
-    return sendJson(res, 200, formatModelReply(parsed, verifiedVerses, language));
+    return {
+      status: 200,
+      data: formatModelReply(parsed, verifiedVerses, language),
+    };
   } catch (err) {
-    return sendJson(res, err.status || 502, {
-      error: err.message || "Unable to process voice right now. Please try again.",
-    });
+    return {
+      status: err.status || 502,
+      data: {
+        error: err.message || "Unable to process voice right now. Please try again.",
+      },
+    };
   }
 }
 
-async function handleListen(req, res) {
+async function handleAskAudio(req, res) {
   let body;
   try {
-    body = await readJsonBody(req, 64 * 1024);
+    body = await readJsonBody(req, 6 * 1024 * 1024);
   } catch (err) {
     return sendJson(res, 400, { error: err.message });
   }
+  const result = await processAskAudio(body);
+  return sendJson(res, result.status, result.data);
+}
 
+async function processListen(body = {}) {
   const cleanText = formatForTts(typeof body.text === "string" ? body.text.trim() : "");
   if (!cleanText) {
-    return sendJson(res, 400, { error: "No text provided to read aloud." });
+    return { status: 400, json: { error: "No text provided to read aloud." } };
   }
 
   const apiKey = loadApiKey();
   if (!apiKey) {
-    return sendJson(res, 500, {
-      error: "Voice is unavailable right now, but you can read the message above.",
-    });
+    return {
+      status: 500,
+      json: { error: "Voice is unavailable right now, but you can read the message above." },
+    };
   }
 
   try {
@@ -510,18 +542,24 @@ async function handleListen(req, res) {
     const data = await response.json();
     if (!response.ok || data.error) {
       const isLimit = response.status === 429;
-      return sendJson(res, isLimit ? 429 : 503, {
-        error: isLimit
-          ? "Voice limit reached for now. Your written reply is still here."
-          : "Voice could not be generated right now. Your written reply is still here.",
-      });
+      return {
+        status: isLimit ? 429 : 503,
+        json: {
+          error: isLimit
+            ? "Voice limit reached for now. Your written reply is still here."
+            : "Voice could not be generated right now. Your written reply is still here.",
+        },
+      };
     }
 
     const inlineData = data.candidates?.[0]?.content?.parts?.[0]?.inlineData;
     if (!inlineData?.data) {
-      return sendJson(res, 503, {
-        error: "Voice could not be generated right now. Your written reply is still here.",
-      });
+      return {
+        status: 503,
+        json: {
+          error: "Voice could not be generated right now. Your written reply is still here.",
+        },
+      };
     }
 
     let audioBuffer = Buffer.from(inlineData.data, "base64");
@@ -534,18 +572,35 @@ async function handleListen(req, res) {
       mimeType = "audio/wav";
     }
 
-    res.writeHead(200, {
-      "Content-Type": mimeType,
-      "Content-Length": audioBuffer.length,
-      "Cache-Control": "no-store",
-      "X-Content-Type-Options": "nosniff",
-    });
-    res.end(audioBuffer);
+    return { status: 200, audioBuffer, mimeType };
   } catch {
-    return sendJson(res, 503, {
-      error: "Voice could not be generated right now. Your written reply is still here.",
-    });
+    return {
+      status: 503,
+      json: {
+        error: "Voice could not be generated right now. Your written reply is still here.",
+      },
+    };
   }
+}
+
+async function handleListen(req, res) {
+  let body;
+  try {
+    body = await readJsonBody(req, 64 * 1024);
+  } catch (err) {
+    return sendJson(res, 400, { error: err.message });
+  }
+  const result = await processListen(body);
+  if (result.json) {
+    return sendJson(res, result.status, result.json);
+  }
+  res.writeHead(200, {
+    "Content-Type": result.mimeType,
+    "Content-Length": result.audioBuffer.length,
+    "Cache-Control": "no-store",
+    "X-Content-Type-Options": "nosniff",
+  });
+  res.end(result.audioBuffer);
 }
 
 const MIME_TYPES = {
@@ -608,4 +663,13 @@ if (require.main === module) {
   });
 }
 
-module.exports = { server, isCrisisMessage, loadVerses, stripPauseTags, formatForTts };
+module.exports = {
+  server,
+  isCrisisMessage,
+  loadVerses,
+  stripPauseTags,
+  formatForTts,
+  processAsk,
+  processAskAudio,
+  processListen,
+};

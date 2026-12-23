@@ -1,0 +1,22 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["verses.json", "public/verses-audio/**"]
+
+[[redirects]]
+  from = "/api/ask"
+  to = "/.netlify/functions/ask"
+  status = 200
+
+[[redirects]]
+  from = "/api/ask-audio"
+  to = "/.netlify/functions/ask-audio"
+  status = 200
+
+[[redirects]]
+  from = "/api/listen"
+  to = "/.netlify/functions/listen"
+  status = 200
